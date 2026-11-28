@@ -1,6 +1,7 @@
 # Projeto Integrado - Modelagem de Dados
 ## Identificação
-**Aluno:** Murilo Jeronimo 
+**Aluno:** Murilo Luís Villela Jeronimo
+**RA:** 26000866
 **Curso:** Análise e Desenvolvimento de Sistemas 
 **Projeto:** Modelagem de Dados e Inteligência de Negócios Aplicadas ao Processo Produtivo da Multiway Infra
 ## Sobre o Projeto
